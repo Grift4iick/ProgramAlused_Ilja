@@ -181,11 +181,11 @@ while True:
                 break
             k -= m
             pannid += 1
-    elif valik.lower() == 'q':
-        print("Programmist väljumine")
-        break
-    else:
-        print("Viga: Plaun sisesta number (1-31) või 'q' väljumiseks: ")
+elif valik.lower() == 'q':
+    print("Programmist väljumine")
+    break
+else:
+    print("Viga: Plaun sisesta number (1-31) või 'q' väljumiseks: ")
 
 
     
