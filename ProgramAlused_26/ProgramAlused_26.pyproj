@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>26e20f6d-1eb5-430b-8284-551ea8c36ec1</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Teema_4_list.py</StartupFile>
+    <StartupFile>Isseseisev_töö\Töö_4_1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -22,15 +22,22 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="..\klassitöö 16.11.2026.py">
-      <Link>klassitöö 16.11.2026.py</Link>
+      <Link>Klassitöö\klassitöö 16.11.2026.py</Link>
     </Compile>
-    <Compile Include="ProgramAlused_26.py" />
-    <Compile Include="Teema_3_Kordused.py" />
-    <Compile Include="Teema_4_list.py" />
-    <Compile Include="Too_1_1.py" />
-    <Compile Include="Töö 2.5 Antud vigase koodi parandamine %28rühm 2%29.19.11.2026.py" />
-    <Compile Include="Töö_3_1_.py" />
-    <Compile Include="Töö_3_3.py" />
+    <Compile Include="Isseseisev_töö\Töö_4_1.py" />
+    <Compile Include="Klassitöö\ProgramAlused_26.py" />
+    <Compile Include="Klassitöö\Teema_3_Kordused.py" />
+    <Compile Include="Klassitöö\Teema_4_list.py" />
+    <Compile Include="Klassitöö\Too_1_1.py" />
+    <Compile Include="Kontrolltöö\Töö 2.5 Antud vigase koodi parandamine %28rühm 2%29.19.11.2026.py" />
+    <Compile Include="Klassitöö\Töö_3_1_.py" />
+    <Compile Include="Klassitöö\Töö_3_3.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Klassitöö\" />
+    <Folder Include="Kodutöö\" />
+    <Folder Include="Isseseisev_töö\" />
+    <Folder Include="Kontrolltöö\" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
