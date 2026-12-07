@@ -209,4 +209,3 @@ while True:
     # Kui sisestati vale taseme number
     else:
         print("Vale valik! Sisesta 1, 2, 3 või q.")
-  
