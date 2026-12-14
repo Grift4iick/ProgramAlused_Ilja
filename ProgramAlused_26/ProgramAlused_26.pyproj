@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>26e20f6d-1eb5-430b-8284-551ea8c36ec1</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Isseseisev_töö\Töö_4_1.py</StartupFile>
+    <StartupFile>Isseseisev_töö\Töö_5_1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -32,6 +32,8 @@
     <Compile Include="Kontrolltöö\Töö 2.5 Antud vigase koodi parandamine %28rühm 2%29.19.11.2026.py" />
     <Compile Include="Klassitöö\Töö_3_1_.py" />
     <Compile Include="Klassitöö\Töö_3_3.py" />
+    <Compile Include="Isseseisev_töö\Töö_5_1.py" />
+    <Compile Include="Isseseisev_töö\minu_moodul_2.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Klassitöö\" />
